@@ -61,7 +61,7 @@ class finegoldlichess {
     this.options = await UserPrefs.getOptions();
 
     this.addListeners(this.movesElement);
-    
+
     // Start if the extension is enabled and the game is not over
     if (this.options.enabled && !isGameOver) {
       await this.start();
@@ -142,7 +142,7 @@ const observer = new MutationObserver((mutations, observerInstance) => {
   // Workaround to get $moves-tag set in
   // https://github.com/ornicar/lila/blob/master/ui/round/css/_constants.scss#L10
   // The actual element name is changed often.
-  const movesElement = document.querySelector('aPp, l4x');
+  const movesElement = document.querySelector('DV2X, aPp, l4x');
 
   if (!movesElement) { return; }
 
