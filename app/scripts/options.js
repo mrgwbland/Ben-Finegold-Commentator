@@ -5,7 +5,8 @@ class OptionsCtrl {
     this.commentatorMetaDefaults = {
       finegold: { icon: 'Finegold.png', name: 'Ben Finegold' },
       //hikaru: { icon: 'Hikaru.png', name: 'Hikaru Nakamura' },
-      graif: { icon: 'graif.png', name: 'William Graif' }
+      graif: { icon: 'Graif.png', name: 'William Graif' },
+      rosen: { icon: 'Rosen.png', name: 'Eric Rosen' }
     };
 
     this.elements = {
